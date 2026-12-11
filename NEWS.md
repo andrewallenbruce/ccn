@@ -1,5 +1,11 @@
 <!-- NEWS.md is maintained by https://cynkra.github.io/fledge, do not edit -->
 
+# ccn 0.0.0.9145 (2026-12-11)
+
+* updated `vctrs` & `collapse` versions
+* fix parent-finding
+
+
 # ccn 0.0.0.9144 (2026-10-14)
 
 * update/re-render roxygen2 documentation
